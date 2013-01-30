@@ -1,1 +1,0 @@
-[[libp11 PKCS#11 wrapper library|https://github.com/OpenSC/OpenSC/wiki/libp11-PKCS%2311-wrapper-library]]
