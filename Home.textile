@@ -15,7 +15,6 @@ For a list of all authors and contributers as well as detailed license informati
 h2. Starting Points
 
  * "Download":https://sourceforge.net/projects/opensc/files/libp11/ the lastest version of libp11.
- * [[libp11/QuickStart|libp11/QuickStart]] -- How to install libp11 and how to use it in your applications.
 
  * "MailingLists":https://sourceforge.net/p/opensc/mailman/?source=navbar -- How to contact us.
 
