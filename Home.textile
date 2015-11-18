@@ -14,7 +14,7 @@ For a list of all authors and contributers as well as detailed license informati
 
 h2. Starting Points
 
- * "Download":https://sourceforge.net/projects/opensc/files/libp11/ the lastest version of libp11.
+ * "Download":https://github.com/OpenSC/libp11/releases the lastest version of libp11.
 
  * "MailingLists":https://sourceforge.net/p/opensc/mailman/?source=navbar -- How to contact us.
 
