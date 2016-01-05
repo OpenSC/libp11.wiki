@@ -1,6 +1,6 @@
 # libp11 - PKCS#11 wrapper library
 
-_libp11_ is a library implementing a thin layer on top of PKCS#11 API to make using PKCS#11 implementations easier. 
+_libp11_ is a library implementing a thin layer on top of [PKCS#11 API](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=pkcs11) to make using PKCS#11 implementations easier. 
 
 The official name for PKCS#11 is
 "RSA Security Inc. PKCS #11 Cryptographic Token Interface (Cryptoki)".
