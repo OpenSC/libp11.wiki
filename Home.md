@@ -21,7 +21,7 @@ the License, or (at your option) any later version.
 
 ### Important Links
 * [Download](https://github.com/OpenSC/libp11/releases) the _libp11_ releases
-* [Installation](https://github.com/OpenSC/libp11/blob/master/README.md) overview
+* [Installation](https://github.com/OpenSC/libp11/blob/master/INSTALL.md) overview
 * Important [changes](https://github.com/OpenSC/libp11/blob/master/NEWS)
 * [Mailing lists](http://sourceforge.net/p/opensc/mailman/)
 
